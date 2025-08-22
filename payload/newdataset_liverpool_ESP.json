@@ -1,0 +1,17 @@
+{
+    "DELIVERED": "Número único del pedido entregado",
+    "ORDER_HEADER_KEY_dt": "Fecha de creación del pedido en formato AAAA-MM-DD",
+    "EDD1_dt": "Fecha estimada de entrega según planificación (formato AAAA-MM-DD)",
+    "FUTURE": "TRUE si el producto proviene de inventario externo (no en almacén físico)",
+    "ON_HAND": "TRUE si el producto está disponible en el almacén principal para entrega inmediata",
+    "CREATETS_DELIVERED": "Marca de tiempo de creación de la orden entregada (formato completo)",
+    "STATUS_DATE": "Fecha del estado actual del pedido",
+    "ESTIMATED_DELIVERY_DAYS": "Número de días estimados para la entrega del pedido",
+    "REAL_DELIVERY_DAYS": "Número real de días en los que se realizó la entrega",
+    "DAY": "Día de la semana en que se espera la entrega del pedido",
+    "CUMPLE DIA EXACTO": "TRUE si el pedido se entregó exactamente en la fecha estimada (EDD1_dt)",
+    "CUMPLE ANTES": "TRUE si el pedido se entregó antes de la fecha estimada (EDD1_dt)",
+    "CUMPLE DESPUES": "TRUE si el pedido se entregó después de la fecha estimada (EDD1_dt)",
+    "REESCHEDULES": "TRUE si la fecha estimada de entrega fue modificada después de creada la orden"
+}
+  

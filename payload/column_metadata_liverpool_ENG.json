@@ -1,0 +1,16 @@
+{
+    "ORDER_NO": "Unique identifier for the order",
+    "PRODUCT_AVAILABILITY_DATE": "Datetime when the product is available in inventory for delivery",
+    "CREATETS": "Datetime when the order was created",
+    "ORDER_HEADER_KEY": "Order creation date in day/month/year format",
+    "ENTERPRISE_KEY": "Origin store for the order (LIVERPOOL or SUBURBIA)",
+    "REQ_DELIVERY_DATE": "Estimated delivery date (do not use this field in analysis)",
+    "EDD1": "Estimated delivery date (different format from REQ_DELIVERY_DATE)",
+    "STATUS": "Numeric code representing the order status (e.g. 9000.03 = delivered)",
+    "ITEM_ID": "Product ID (not relevant for analysis)",
+    "DELIVERY_DAYS": "Days it will take for the order to arrive",
+    "DAY": "Day of the week the order is expected to arrive",
+    "CREATETS_DT": "Datetime when the order was created",
+    "FUTURE": "TRUE if the inventory comes from a third party (not in physical warehouse)",
+    "ON_HAND": "TRUE if the product is available in the main warehouse for delivery"
+}

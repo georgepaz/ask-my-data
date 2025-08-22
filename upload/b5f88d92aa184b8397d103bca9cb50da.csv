@@ -1,0 +1,4 @@
+﻿ORDER_NO # bigint # unique identifier for the order,PRODUCT_AVAILABILITY_DATE # timestamp # datetime when the product is available in inventory for delivery, ..., FUTURE # varchar(50) # TRUE if the inventory comes from a third party (not in physical warehouse),ON_HAND # varchar(50) # TRUE if the product is available in the main warehouse for delivery
+9807214409,2025-04-16 00:00:00.0,2025-04-16 00:00:15.0,2025-04-16,"LIVERPOOL",2025-04-21 23:59:00.0,2025-04-21,9000.03,1090532720,5,"Wednesday",2025-04-16 00:00:00.0,NULL,"True"
+9807214417,NULL,2025-04-16 00:00:35.0,2025-04-16,"LIVERPOOL",NULL,NULL,9000.02,1172615321,,"Wednesday",2025-04-16 00:00:00.0,NULL,NULL
+9807214425,2025-04-16 00:00:00.0,2025-04-16 00:01:50.0,2025-04-16,"LIVERPOOL",2025-04-24 23:59:00.0,2025-04-24,2160.00,1159362341,8,"Wednesday",2025-04-16 00:01:00.0,NULL,"True"

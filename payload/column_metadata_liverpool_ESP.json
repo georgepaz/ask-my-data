@@ -1,0 +1,16 @@
+{
+    "ORDER_NO": "Identificador único del pedido",
+    "PRODUCT_AVAILABILITY_DATE": "Fecha y hora en que el producto está disponible en inventario para entrega",
+    "CREATETS": "Fecha y hora en que se creó el pedido",
+    "ORDER_HEADER_KEY": "Fecha de creación del pedido en formato año/mes/día",
+    "ENTERPRISE_KEY": "Tienda de origen del pedido (LIVERPOOL o SUBURBIA)",
+    "REQ_DELIVERY_DATE": "Fecha estimada de entrega (no usar este campo en el análisis)",
+    "EDD1": "Fecha estimada de entrega (formato diferente al de REQ_DELIVERY_DATE)",
+    "STATUS": "Código numérico que representa el estado del pedido (por ejemplo: 9000.03 = entregado)",
+    "ITEM_ID": "ID del producto (no relevante para el análisis)",
+    "DELIVERY_DAYS": "Días que tomará llegar el pedido",
+    "DAY": "Día de la semana en que se espera que llegue el pedido",
+    "CREATETS_DT": "Fecha y hora en que se creó el pedido",
+    "FUTURE": "TRUE si el inventario proviene de un tercero (no en almacén físico)",
+    "ON_HAND": "TRUE si el producto está disponible en el almacén principal para entrega"
+}

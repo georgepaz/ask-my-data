@@ -1,0 +1,23 @@
+{
+    "ORDER_NO": "VARCHAR(25) - Identificador único asignado a cada pedido.",
+    "RESERVATION_ID": "VARCHAR(25) - Indica si se reservó o no inventario dentro de esta orden. Muestra cuantas órdenes tienen reservación de inventario.",
+    "PRODUCT_AVAILABILITY_DATE": "DATE - Fecha y hora en que el producto está disponible en inventario para ser entregado al cliente.",
+    "FECHA_CREACION": "DATE - Fecha y hora en que se creó el pedido en el sistema.",
+    "ENTERPRISE_KEY": "VARCHAR(25) - Tienda de origen del pedido. Los valores posibles son: 'LIVERPOOL' o 'SUBURBIA'.",
+    "ENTRY_TYPE": "VARCHAR(25) - Canal de venta a través del cual se realizó el pedido. Ejemplos: APP (aplicación del cliente), APV (aplicación del vendedor), WAP (sitio web), SOMS, CSC (centro de atención telefónica).",
+    "REQ_DELIVERY_DATE": "DATE - Fecha estimada de entrega solicitada por el cliente o una nueva fecha asignada en caso de reprogramación (conocida como 'reschedule').",
+    "EDD1": "DATE - Primera fecha estimada de entrega comunicada al cliente. También se conoce como 'fecha ticket'.",
+    "STATUS": "DECIMAL(12,4) - Código numérico que indica el estado del pedido. Ejemplos: 9000, 9000.02, 9000.03 y 9000.04 indican pedidos cancelados; 3700.7777 indica pedido entregado.",
+    "ITEM_ID": "BIGINT - Identificador del producto. No se utiliza para el análisis.",
+    "EXTN_PAUSE_FOR_RDD_ADD": "VARCHAR(25) - Indica si la entrega fue pausada por solicitud del cliente: 'Y' significa que está en pausa, 'N' significa que ya no está en pausa, y NULL indica que nunca fue pausada.",
+    "FECHA_ENTREGA": "DATE - Fecha en que el producto fue efectivamente entregado al cliente.",
+    "FIRST_USER": "VARCHAR(50) - Identificador del primer usuario o sistema que reprogramó la orden. En particular, se utiliza para rastrear quién realizó la primera modificación que generó un reprogramación ('reschedule') de la fecha estimada de entrega.",
+    "LAST_USER": "VARCHAR(50) - Identificador del último usuario o sistema que reprogramó la orden. En particular, se utiliza para rastrear quién realizó la más reciente modificación que generó un reprogramación ('reschedule') de la fecha estimada de entrega.",
+    "LAST_DATE": "DATE - Fecha más reciente en la que se hizo alguna reprogramación.",
+    "ESTIMATED_DELIVERY_DAYS": "VARCHAR(25) - Número de días estimados para entregar el pedido, calculado desde la creación del pedido (CREATETS) hasta la fecha estimada (EDD1).",
+    "REAL_DELIVERY_DAYS": "VARCHAR(25) - Número real de días que tomó la entrega del pedido, calculado desde la creación del pedido (CREATETS) hasta la fecha efectiva de entrega (FECHA_ENTREGA).",
+    "FECHA_EXACTA": "VARCHAR(25) - TRUE si el pedido fue entregado exactamente en la fecha estimada (EDD1).",
+    "FECHA_ANTES": "VARCHAR(25) - TRUE si el pedido fue entregado antes de la fecha estimada (EDD1).",
+    "FECHA_DESPUES": "VARCHAR(25) - TRUE si el pedido fue entregado después de la fecha estimada (EDD1).",
+    "RESCHEDULE": "VARCHAR(25) - TRUE si la fecha estimada inicial (EDD1) fue modificada. En ese caso, la nueva fecha de entrega estimada se almacena en REQ_DELIVERY_DATE."
+}
