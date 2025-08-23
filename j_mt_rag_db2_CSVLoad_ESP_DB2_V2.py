@@ -125,7 +125,7 @@ default_pdf_hash = hash_file('static/default-files/resume-sample.pdf')
 default_csv_hash = hash_file('static/default-files/hrdata.csv')
 
 #conn_str='database=bludb;hostname=b70af05b-76e4-4bca-a1f5-23dbb4c6a74e.c1ogj3sd0tgtu0lqde00.databases.appdomain.cloud;port=32716;protocol=tcpip;uid=wsz74808;pwd=ZI3ddjEOJWH6fC91;Security=SSL'
-conn_str='database=bludb;hostname=b0aebb68-94fa-46ec-a1fc-1c999edb6187.c3n41cmd0nqnrk39u98g.databases.appdomain.cloud;port=31249;protocol=tcpip;uid=tdm12633;pwd=Vg1Wh2zzHJvA9EMw;Security=SSL'
+conn_str='database=bludb;hostname=54a2f15b-5c0f-46df-8954-7e38e612c2bd.c1ogj3sd0tgtu0lqde00.databases.appdomain.cloud;port=32733;protocol=tcpip;uid=wwm04176;pwd=gkMeVxLiBCKGRM1i;Security=SSL'
 
 def getDBConnection():
 	try:
